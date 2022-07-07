@@ -2,11 +2,11 @@
 
 <ul>
 <li>
-<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki"> Começando </a>
+<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki"> Home </a>
 </li>
 <ul>
 <li>
-<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Funcoes-do-Programa"> Funções do Programa </a>
+<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Primeiros-Passos"> Primeiros Passos </a>
 </li>
 </ul>
 <li>
