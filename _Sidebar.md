@@ -18,13 +18,13 @@
 </ul>
 </li>
 <li>
-<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Front-End"> Back End </a>
+<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Back-End"> Back End </a>
 <ul>
 <li> <a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Primeira-Etapa-Back-End"> 1ª Etapa </a> </li>
 </ul>
 </li>
 <li>
-<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Front-End"> Mobile </a>
+<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Mobile"> Mobile </a>
 <ul>
 <li> <a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Primeira-Etapa-Mobile"> 1ª Etapa </a> </li>
 </ul>
