@@ -2,14 +2,27 @@
 
 <ul>
 <li>
+<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki"> Começando </a>
+</li>
+<ul>
+<li>
+<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Funcoes-do-Programa"> Funções do Programa </a>
+</li>
+</ul>
+<li>
 <a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Utilizadores"> Utilizadores </a>
+<ul>
+<li>
+<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Tutorial"> Tutorial </a>
+</li>
+</ul>
 </li>
 <li>
 <a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Programadores"> Programadores </a>
 </li>
 <ul>
 <li>
-<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Planos-Desenvolvimento"> Planos de Desenvolvimento </a> </li>
+<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Planos-de-Desenvolvimento"> Planos de Desenvolvimento </a> </li>
 <ul>
 <li>
 <a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Front-End"> Front End </a> 
