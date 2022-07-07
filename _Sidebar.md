@@ -9,7 +9,7 @@
 </li>
 <ul>
 <li>
-<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Desenvolvimento"> Planos de Desenvolvimento </a> </li>
+<a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Planos-Desenvolvimento"> Planos de Desenvolvimento </a> </li>
 <ul>
 <li>
 <a href="https://github.com/In-All-Web/SistemaAgendamento/wiki/Front-End"> Front End </a> 
